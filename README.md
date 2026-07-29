@@ -125,6 +125,19 @@ Tests are written with Pest 4 under `tests/`.
 vendor/bin/pint
 ```
 
-## License
 
-Proprietary — All rights reserved. This codebase is not licensed for public use, redistribution, or reuse.
+### License
+
+This project is open-source software licensed under the MIT license.
+
+---
+
+**Built with Laravel, Filament, and modern web technologies to deliver a seamless healthcare booking experience.**
+
+### Author
+
+Developed by **Mohamed Elabyad**
+
+📧 [m.elabyad.work@gmail.com](mailto:m.elabyad.work@gmail.com)
+
+Feel free to reach out for questions, feedback, or collaboration opportunities!
